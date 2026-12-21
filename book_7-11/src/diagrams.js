@@ -357,6 +357,51 @@ const staticDiagrams = {
   <text x="660" y="254" class="d-small">Ā ∩ B</text>
   <text x="660" y="354" class="d-small">Ā ∩ B̄</text>
 </svg>`
+  }),
+
+  'complex-plane': wrapFigure({
+    title: 'Комплексная плоскость',
+    caption:
+      'Комплексная плоскость: числу z = 3 + 2i соответствует точка (3; 2), сопряжённое число z̄ = 3 − 2i симметрично относительно оси Re. Модуль r — длина вектора, φ — аргумент.',
+    svg: `<svg class="diagram-svg" viewBox="0 0 560 400" role="img" aria-label="Комплексная плоскость с точкой z = 3 + 2i, сопряжённой точкой и аргументом" xmlns="http://www.w3.org/2000/svg">
+  <title>Комплексная плоскость</title>
+  <defs>
+    <marker id="complex-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" class="d-arrow"/></marker>
+  </defs>
+  <line x1="55" y1="210" x2="530" y2="210" class="d-stroke-soft" marker-end="url(#complex-arrow)"/>
+  <line x1="280" y1="375" x2="280" y2="30" class="d-stroke-soft" marker-end="url(#complex-arrow)"/>
+  <line x1="330" y1="204" x2="330" y2="216" class="d-stroke-soft"/>
+  <line x1="380" y1="204" x2="380" y2="216" class="d-stroke-soft"/>
+  <line x1="430" y1="204" x2="430" y2="216" class="d-stroke-soft"/>
+  <line x1="480" y1="204" x2="480" y2="216" class="d-stroke-soft"/>
+  <line x1="274" y1="160" x2="286" y2="160" class="d-stroke-soft"/>
+  <line x1="274" y1="110" x2="286" y2="110" class="d-stroke-soft"/>
+  <line x1="274" y1="260" x2="286" y2="260" class="d-stroke-soft"/>
+  <line x1="274" y1="310" x2="286" y2="310" class="d-stroke-soft"/>
+  <line x1="430" y1="110" x2="430" y2="210" class="d-dash"/>
+  <line x1="430" y1="110" x2="280" y2="110" class="d-dash"/>
+  <line x1="430" y1="310" x2="430" y2="210" class="d-dash"/>
+  <line x1="280" y1="210" x2="430" y2="110" class="d-accent" marker-end="url(#complex-arrow)"/>
+  <line x1="280" y1="210" x2="430" y2="310" class="d-stroke" stroke-dasharray="5 5"/>
+  <path d="M 365 210 A 85 85 0 0 0 350.8 162.8" class="d-accent" fill="none"/>
+  <circle cx="430" cy="110" r="5.5" class="d-point"/>
+  <circle cx="430" cy="310" r="5.5" class="d-point-secondary"/>
+  <text x="249" y="233" class="d-label">O</text>
+  <text x="536" y="205" class="d-label">Re</text>
+  <text x="287" y="24" class="d-label">Im</text>
+  <text x="330" y="233" class="d-small" text-anchor="middle">1</text>
+  <text x="380" y="233" class="d-small" text-anchor="middle">2</text>
+  <text x="430" y="233" class="d-small" text-anchor="middle">3</text>
+  <text x="480" y="233" class="d-small" text-anchor="middle">4</text>
+  <text x="264" y="164" class="d-small" text-anchor="end">1</text>
+  <text x="264" y="114" class="d-small" text-anchor="end">2</text>
+  <text x="264" y="264" class="d-small" text-anchor="end">−1</text>
+  <text x="264" y="314" class="d-small" text-anchor="end">−2</text>
+  <text x="447" y="104" class="d-label">z = 3 + 2i</text>
+  <text x="447" y="338" class="d-label">z̄ = 3 − 2i</text>
+  <text x="347" y="197" class="d-accent">φ</text>
+  <text x="392" y="142" class="d-accent">r</text>
+</svg>`
   })
 };
 
